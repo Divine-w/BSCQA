@@ -1,0 +1,333 @@
+2025-04-15 22:25:35.307 | INFO     | __main__:register_tool:71 - Registered tool: web_search
+2025-04-15 22:25:35.307 | INFO     | __main__:register_tool:71 - Registered tool: bibSQL
+2025-04-15 22:25:35.308 | INFO     | __main__:run:154 - Starting OpenManus server (stdio mode)
+2025-04-15 22:26:10.513 | INFO     | __main__:tool_method:40 - Executing web_search: {'query': '2025 upcoming literary works', 'num_results': 5, 'lang': None, 'country': None, 'fetch_content': None}
+2025-04-15 22:26:10.514 | INFO     | app.tool.web_search:_try_all_engines:299 - 🔎 Attempting search with Baidu...
+2025-04-15 22:26:11.914 | INFO     | __main__:tool_method:43 - Result of web_search: Search results for '2025 upcoming literary works':
+
+1. ...Community: Upcoming Events & News January 2025 - Li...
+   URL: http://www.baidu.com/link?url=SzYxMSigFBsB2n-vB1IK9tl9rbktWCzDc56yFJWHBGk3k91aMOUj7bg-2Eec02jkf2--Vin_yMlKJa_xrCNRxNDPBbZblspOlJTkGT7pww2asKALP0XL_XMzAi_qTU1j
+   Description: ...Community: Upcoming Events & News January 2025 - Li...查看此网页的中文翻译，请点击 翻译此页
+
+
+
+
+
+
+
+
+2024年12月20日  Tuesday, February 4th, at 7:00 p.m.|Literary Arts,716 SE Grand Ave, Portland, OR 97214 | FREE Join us as we celebrate the debut novel from Portland author and Or...literary-arts.org/2024/12/in-t...
+
+
+
+
+2. 2025 upcoming literary works的最新相关信息
+   URL: http://www.baidu.com/link?url=6xCQionWOuGKq5q82f2z6ctfxtuZEXco4n2Xc8doB2d4yJZY8betKtXcfHY6lkISNjE0Rz0iY7rXNEkNV81MTQDkY5pENP8JqBq7o3R9jdnqUW33c6gmD-O5oOjaW8MX
+   Description: 2025 upcoming literary works的最新相关信息《三体》图像小说亮相2025年伦敦书展 版权护航文学作品出海版权护航文学作品出海 在版权输出至多个国家和地区之后,近日,基于我国作家刘慈欣创作的科幻巨著《三体》改编的图像小说亮相2025年伦敦书展,出版方现场举办了国际版权推介会暨...中国产业经济信息网3月31日
+
+
+播报
+
+
+
+暂停
+
+2025法语活动月精彩纷呈,“非洲法语文学译丛”即将...其中,“非洲法语文学译丛”新书发布会将于2025年3月23日在茑屋书店(上生新所店)举办。 “非洲法语文学译丛”由上海译文出版社...澎湃新闻3月26日
+
+
+播报
+
+
+
+暂停
+
+3. Manga Archives | The Otaku's Study
+   URL: http://www.baidu.com/link?url=6xCQionWOuGKq5q82f2z6dNKCdzBXuY0WU_MNRdtpzobKDA4-WCWSFhq847pq-oG
+   Description: Manga Archives | The Otaku's Study查看此网页的中文翻译，请点击 翻译此页7天前 March 8, 2025  Western publisher and localiser of manga, novels and other literary works has recently cast their gaze forward to the end of this year to earl...www.otakustudy.com/manga/
+
+4. The China-Russia Years of Culture emphasize people-to-...
+   URL: http://www.baidu.com/link?url=6xCQionWOuGKq5q82f2z6eQUTR4WQr8oTFtYP3JyQVVndOn86P9i8zE2ZXUBnm-EIW_AOZBw-_KlC1ef2_Rup7ZyeyVPdIIwFodjdN3UUAwRkaRVAXNHZFzLxeCLU9xR
+   Description: The China-Russia Years of Culture emphasize people-to-...2024年5月20日  In the hearts of Chinese people, both Gorky and Lu Xun occupied pivotal positions in history, as they shouldered the responsibility of guiding their...中国孔子网
+
+
+播报
+
+
+
+暂停
+
+5. 象形文字工作室2025年新书预告_澎湃号·湃客_澎湃新闻-The...
+   URL: http://www.baidu.com/link?url=p_jn51M9mXV9ROD3oOW2txMKCegAqJtIkJGgGbAO7HdWy7TM7QRLQ71vMMA0WY1-DoVFpuS_SF_07vx_ULtGtq
+   Description: 象形文字工作室2025年新书预告_澎湃号·湃客_澎湃新闻-The...
+
+
+
+
+
+
+
+
+2025年1月23日  预计出版时间:2025年5月 面向人类情感的综合艺术 瓦格纳在本书中提出一个雄心勃勃的艺术理想:“Gesamtkunstwerk”(综合艺术作品)。他认为,未来的艺术应该将各种艺术形式(音乐...澎湃新闻
+
+
+播报
+
+
+
+暂停
+
+Metadata:
+- Total results: 5
+- Language: zh
+- Country: cn
+2025-04-15 22:26:28.538 | INFO     | __main__:tool_method:40 - Executing web_search: {'query': '2025 upcoming novels', 'num_results': 5, 'lang': 'en', 'country': None, 'fetch_content': None}
+2025-04-15 22:26:28.539 | INFO     | app.tool.web_search:_try_all_engines:299 - 🔎 Attempting search with Baidu...
+2025-04-15 22:26:29.840 | INFO     | __main__:tool_method:43 - Result of web_search: Search results for '2025 upcoming novels':
+
+1. novels | Maggie Blackbird
+   URL: http://www.baidu.com/link?url=9h7eIB7nR9UP0KiNCa2BhBRBFAY41C-2VE7QGiK08YpNn6wsoui1osJpPKGOmkWb4F5GFQ_RWZrGP6ROMLn9bK
+   Description: novels | Maggie Blackbird查看此网页的中文翻译，请点击 翻译此页2025年3月31日  March 15, 2025 Today, author Nicole DiCicco is guesting. She’s sharing her upcoming releases. Check out her latest release Everything Happens for a...maggieblackbird.com/tag/novels/
+
+2. Summer 2024’s Top New Upcoming Novels | LIFESTYLE
+   URL: http://www.baidu.com/link?url=SFSVTSClJVAwkvTSBUuNCKPKmmvnZp3Mxk2AkArQOAuNtK2_M5pQ2oXWijR7QfMTzFjQAqiWbCmhnzpLCZZ4xKgiEho5r9oIPD_nT118Jr_
+   Description: Summer 2024’s Top New Upcoming Novels | LIFESTYLE查看此网页的中文翻译，请点击 翻译此页
+
+
+
+
+
+
+
+
+2024年7月6日  Summer 2024’s Top New Upcoming Novels As summer unfolds its warm embrace, there’s no better companion than a captivating book. Whether you’re lounging by the be...www.realstylenetwork.com/lifes...
+
+
+播报
+
+
+
+暂停
+
+3. FangirlNation Magazine - A Bayou for the Nerdy and San...
+   URL: http://www.baidu.com/link?url=IpmnLMAvpOa-QSfSB5Ob6pntmIOFfA9f9qMhhUQpW9xHnei5Gi9J39YGwcHXRbBX
+   Description: FangirlNation Magazine - A Bayou for the Nerdy and San...查看此网页的中文翻译，请点击 翻译此页
+
+
+
+
+
+
+
+
+Victoria IrwinMarch 23, 2025Comics & NovelsUncategorized Dark Horse has announced the upcoming English translation of Sanho’s Purgatory Funeral Cakes, Volume 1. Translated by ...fangirlnation.com/
+
+4. 40 of the best new books in 2025 | Books to Read | Nat...
+   URL: http://www.baidu.com/link?url=X10lEW-2cO-LlBj0HbNuY0hFs3G3i21J49YfpYW43kj0iVPCODx__pqAxXd_ECE5nJzaFRtLuWKyEykRLW8bmOdf7Coe3vPd0I9xH4_Xyo2tvBf7SqMM-MmIEbBou5WX
+   Description: 40 of the best new books in 2025 | Books to Read | Nat...Here's our guide to some of the best books to be discovered in bookshops this year – January to June edition! We've got long-awaited literary masterpieces by bes...www.nationalbooktokens.com/boo...
+
+5. FCBD 2025 – SMASH PAGES
+   URL: http://www.baidu.com/link?url=yeVnzuHq06br5OOg03b9zamzI_yEDzHTDoOiqyczwAR1eGn9u1EYXrEFf7ECBuYw
+   Description: FCBD 2025 – SMASH PAGES
+
+
+
+
+
+
+
+
+The other two titles will preview upcoming graphic novels — the early-reader targetedSuperman’s Good Guy Gangand the middle-grade OGNKanga-U: Tests and Tournaments. You can f...smashpages.net/tag/fc...2025/
+
+
+播报
+
+
+
+暂停
+
+Metadata:
+- Total results: 5
+- Language: en
+- Country: cn
+2025-04-15 22:26:49.016 | INFO     | __main__:tool_method:40 - Executing web_search: {'query': 'Penguin Random House 2025 releases', 'num_results': 5, 'lang': 'en', 'country': None, 'fetch_content': None}
+2025-04-15 22:26:49.017 | INFO     | app.tool.web_search:_try_all_engines:299 - 🔎 Attempting search with Baidu...
+2025-04-15 22:26:49.865 | INFO     | __main__:tool_method:43 - Result of web_search: Search results for 'Penguin Random House 2025 releases':
+
+1. 2025年,这些新书值得我们期待_腾讯新闻
+   URL: http://www.baidu.com/link?url=HKdQ4iHX3LWAe-LLLrLj2Q0YxnnM9zq-mJaL-A-ZH1VFI6E_iyO1QQvV25mbYW0GKOSjG27DTFqPUZavJQMCA_
+   Description: 2025年,这些新书值得我们期待_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月16日  小阅读Random·广西师范大学出版社 2025年1月 本书讲述了作家大学毕业后闯荡伦敦。在陷入人生的失意等困境后,三十岁回到家乡苏格兰的农场,在世界尽头寒冷美丽的奥克尼群岛,于...腾讯网
+
+
+播报
+
+
+
+暂停
+
+2. 活得最久的一只小企鹅,一辈子都在给人类当书童|图书|pengu...
+   URL: http://www.baidu.com/link?url=ik3Xhe77SPvnuVeYmxsoA42GW1ImP_S3IKvQFbUAPRMX5VJi8P87BqGAgd7u9aO5rSoFkpmkmQVveHBbw6IsMa
+   Description: 活得最久的一只小企鹅,一辈子都在给人类当书童|图书|pengu...
+
+
+
+
+
+
+
+
+2022年7月6日  LOGO之外,大众对Penguin Books的关注还有相当一部分落在封面设计上。在与Random House(兰登书屋)合并后,Penguin Random Books(企鹅兰登书屋)成为在五大洲拥有超过1万名员工的...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+3. Penguin Pete's New Friends 2025 pdf epub mobi 电子书 -...
+   URL: http://www.baidu.com/link?url=nxjGwyUOopNJ9hDSsY60G-TP0rHQj-L6YhoKV5ZHNiEpYuyzwa5ki9fLm1K3tSmZIe-0JVwZxouYwyZdPzPaWa
+   Description: Penguin Pete's New Friends 2025 pdf epub mobi 电子书 -...2025年3月31日  Penguin Pete's New Friends 2025 pdf epub mobi 电子书 图书描述 Pete is angry when he cannot go fishing with the bigger penguins. He decides to go fis...onlinetoolsland.com/books/2675...
+
+4. Penguin Random House Library Marketing
+   URL: http://www.baidu.com/link?url=nxjGwyUOopNJ9hDSsY60GzWofAwYWGT-IvZKyUsTq6JB64VNLXlX3Gde28NYyOFIFRjBJaJ-RtkxOHG-DQsRcq
+   Description: Penguin Random House Library MarketingThe goal of the Penguin Random House Library Marketing Department is to put great books and audiobooks into the hands of great librarians before they are published.www.penguinrandomhouselibrary....
+
+5. Penguin Random House Common Reads
+   URL: http://www.baidu.com/link?url=nxjGwyUOopNJ9hDSsY60GynAJ1eWr5KgXf8e6OhRTRihi3KBqBHtOlxgly4-GM7W
+   Description: Penguin Random House Common ReadsWe’re pleased to share videos from the 2025 First-Year Experience® Conference. Whether you weren’t able to join us at the conference or would simply like to he...commonreads.com/
+
+Metadata:
+- Total results: 5
+- Language: en
+- Country: cn
+2025-04-15 22:27:06.169 | INFO     | __main__:tool_method:40 - Executing web_search: {'query': '2025 most anticipated books Publishers Weekly', 'num_results': 5, 'lang': 'en', 'country': None, 'fetch_content': None}
+2025-04-15 22:27:06.170 | INFO     | app.tool.web_search:_try_all_engines:299 - 🔎 Attempting search with Baidu...
+2025-04-15 22:27:07.102 | INFO     | __main__:tool_method:43 - Result of web_search: Search results for '2025 most anticipated books Publishers Weekly':
+
+1. 2025 年 15 本令人翘首以盼的新书出炉|亨利|泰勒|奥运会|...
+   URL: http://www.baidu.com/link?url=AYAovMZhmMzXnom-VZPoSTP3ZepkHalSZ6bs9xexDX8RoLyb26fEq662eQPZ6jSyR9hZWPfHGB9O3uKP3mUNyq
+   Description: 2025 年 15 本令人翘首以盼的新书出炉|亨利|泰勒|奥运会|...
+
+
+
+
+
+
+
+
+2025年3月28日  “快乐之皇” 作者:海洋·武(5 月 13 日) 今年,武凭借《时间是位母亲》回归诗歌领域,2025 年他将重返小说创作。《快乐之皇》是对选定的家庭和意外的友谊的致敬,开篇是一位 19...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+2. 2025年,最值得关注的60本新书_腾讯新闻
+   URL: http://www.baidu.com/link?url=Zc0-7DTttyUNFrt4uYuiQNihQRD0nbMQF7VR6-sbNr4qpg5jyJ-ePe3jG_nNZ7LnqFGgYWBiSXJFNsAw4jRKJ_
+   Description: 2025年,最值得关注的60本新书_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月8日  2025重磅新书TOP10 01. 《焦虑的一代》(封面暂定) 作者:乔纳森·海特 预计出版时间:2025年4月 “一个正在进行的全球行动” 如何养育手机里泡大的孩子?如何走出“在现实世界中...腾讯网
+
+3. 2025年,这些新书值得我们期待_腾讯新闻
+   URL: http://www.baidu.com/link?url=Zc0-7DTttyUNFrt4uYuiQNihQRD0nbMQF7VR6-sbNr4qpg5jyJ-ePe3jG_nNZ7LnDM3n-MrKvYAhWBX0vvQm0a
+   Description: 2025年,这些新书值得我们期待_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月16日  惊奇WonderBooks·文汇出版社 2025年1月 本书以两条叙事线交织的方式,借二十余位受访者之口,结合三个少年出海的主线情节,追溯一桩发生在上世纪八十年代的宗族械斗事件。全书...腾讯网
+
+
+播报
+
+
+
+暂停
+
+4. 我们整理了71家出版品牌的2025新书计划|图书|社科|书系|文...
+   URL: http://www.baidu.com/link?url=AYAovMZhmMzXnom-VZPoSTP3ZepkHalSZ6bs9xexDX8_JCcdLS6KYIpEpYr48OieGOC__9Hn3EXBa0vmqlvGiK
+   Description: 我们整理了71家出版品牌的2025新书计划|图书|社科|书系|文...
+
+
+
+
+
+
+
+
+2025年1月16日  刚刚发布的《2024百道图书影响力数据报告》也显示,71.41%的新书连一次被推荐曝光的机会都没有,对于很多图书来说,年初在新书预告中的亮相,可能是它唯一一次高光时刻。 从2022...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+5. 不可不看 · 每周新书丨2025年第12周
+   URL: http://www.baidu.com/link?url=B4vKeh5GIthZqr41yB0n7fh_wjKOo_yVIzui80hrn9MVCTElNmWcX-TfaHB026qTK5vb2KIXvNQr-UGpKTz7EQluVY-_gKY-QyG2EIiIlhm
+   Description: 不可不看 · 每周新书丨2025年第12周
+
+
+
+
+
+
+
+
+2天前 一部内容丰富的投资理财入门佳作。一场跨越历史、心理学和金融学的引人入胜的学习旅程。书中结合生动的历史故事与经典投资案例，如牛顿的股市冒险、蒙娜丽莎失窃案以及富兰克林的复利...
+
+
+
+
+中信出版集团
+
+
+播报
+
+
+
+暂停
+
+Metadata:
+- Total results: 5
+- Language: en
+- Country: cn
+2025-04-15 22:27:26.593 | INFO     | __main__:cleanup:135 - Cleaning up resources

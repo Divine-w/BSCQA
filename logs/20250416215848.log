@@ -1,0 +1,119 @@
+2025-04-16 21:58:50.226 | INFO     | __main__:register_tool:73 - Registered tool: web_search
+2025-04-16 21:58:50.227 | INFO     | __main__:register_tool:73 - Registered tool: bibSQL
+2025-04-16 21:58:50.227 | INFO     | __main__:run:156 - Starting OpenManus server (stdio mode)
+2025-04-16 21:59:21.557 | INFO     | __main__:tool_method:42 - Executing web_search: {'query': '2025年出版的新书推荐', 'num_results': 5, 'lang': 'zh', 'country': 'cn', 'fetch_content': None}
+2025-04-16 21:59:21.557 | INFO     | app.tool.web_search:_try_all_engines:333 - 🔎 Attempting search with Bing...
+2025-04-16 21:59:22.949 | INFO     | app.tool.web_search:_try_all_engines:333 - 🔎 Attempting search with Baidu...
+2025-04-16 21:59:24.098 | INFO     | __main__:tool_method:45 - Result of web_search: Search results for '2025年出版的新书推荐':
+
+1. 1月价值新书榜|2025年什么书会火?50本新书解码出版新风向!
+   URL: http://www.baidu.com/link?url=rpYfjJxWooXhjdIj_jdHBOMX0Pw94IoTzl7Lgqb043gdl6UNpRRgwv3dTCbMDwhFffHj_ma2N51TgmSnWNiL4q
+   Description: 1月价值新书榜|2025年什么书会火?50本新书解码出版新风向!
+
+
+
+
+
+
+
+
+2025年1月24日  出版社:浙江古籍出版社 出版时间:2025年1月 定价:188.00元 《大唐国库》是我国第一部研究古代国库制度之作,从国家预算、会计审计、收支出纳、钱帛财物、府库调拨等方面,系统...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+2. 2025年,最值得关注的60本新书_腾讯新闻
+   URL: http://www.baidu.com/link?url=m7buYESM-wZt06VJenewBxzNCPsdqMz1mjZn2jNNCn6qT1eWQBpd1V5jAEfQCCGhwH8_wpFD7w_ygQT19GdUHa
+   Description: 2025年,最值得关注的60本新书_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月8日  院士、知名企业家、资深媒体人联袂推荐! 09. 《努力的悖论》(暂定名) 作者:[西] 爱德华多 · 布里塞尼奥 出版时间:2025年2月 《努力的悖论》是世界知名成长型思维专家带来的一...腾讯网
+
+3. 2025年开年值得关注的文学新书30种
+   URL: http://www.baidu.com/link?url=UfWkemrWtyowie7T3nFuLTBjFzSX0B8Z0pl2TUn_X3KaftwGfpkQ10Ok-7KbEh8l55HqFC9JGAx5DP6E7R4c6Awq1yA8JGgECplWOCzmlJm
+   Description: 2025年开年值得关注的文学新书30种
+
+
+
+
+
+
+
+
+2025年1月10日  《小猫和我的战火逃生记》,[英]玛拉·卡森伯格著,何雨珈译,花城出版社2025年1月第一版,56.00元 这是一个惊心动魄的真实故事:二战期间,一名犹太女孩在一只流浪猫的陪伴下于危...个人图书馆
+
+
+播报
+
+
+
+暂停
+
+4. 收藏!2025年“中国好书”书单来了
+   URL: http://www.baidu.com/link?url=w9pF2wEfIIH4KXtf-q_UNmm4AOMwzpc5sIgtKxQduR_vOSobO88ZZpeUo-dN_-Rmasw03iNm16qVHqr9U7ZpuHhogYr2UOn1OOVRMt5cdGi
+   Description: 收藏!2025年“中国好书”书单来了
+
+
+
+
+
+
+
+
+2025年3月14日  迟子建最新散文集、甜瓜奶奶吴明珠的故事、西安导游芥末解读兵马俑；还有中国民间诸神传说，未来技术意念通信，汉字书法之美，青藏高原生物演化传奇……中国好书月度推荐书单...
+
+
+
+
+人民日报
+
+
+播报
+
+
+
+暂停
+
+5. 2025推荐书单 - 聊一下更多精彩
+   URL: http://www.baidu.com/link?url=LAWmmWMV0OuAKliR2kNcIPJBE3ZLVkl_zNaK4ULRb9ZMxJ4lmRDV7leuM-7heVdDb0ve7coa9Gq8gLMK15iMPAbTFplnUIAz2cuiBf-rvzDmplFsYkoEn4y8fhUrYI7bH8D7OPrwFV04hzMy7zjpEQSGb7oOGrEdjtQnisBfkCi3d5lUf2NDUN23rfBNqY-wqnKCasrI9m9opdQWpEzkpPakcCrOLl_7YdaUNWVyE_dSi7qMGd5ScQE5v5vSU3ZDXLFEWqeNmlYFJ6WY3KzM7yQOn_i7X2VIZtvWUkOXQ3GYuUdzmLCuBcONdMOrE-C0jKr3utT-MhAr_B4Vq0AFvTRPxYPt3KBLGUi6SrOq07Q0Q1V0LobROoao2OWvaN2ASYp2k45gqHHauw_kXWJx0Ry5u669rf4-dyGSs37P8VmMbGvhrIXO2Sy_nXU88zLuM1pBbFvhA2vC3S_y7hWQUZz-MKA9MsSrPOq2n6C8zH6o1IIGt2UnhuVpia4Y4PVznyrCzVRExalHGfavk4efJeRnUsufWf7SUNKfGJfxn5-lwUZTShbj_KKqUMyWvp_GOzfDOJ0lM-NLipWatGL-DQevs4rtaY7S6ed-WIaT01m_3f7JzFNzoARy-Eb6NTc6hJqkJV8ryrRj3mpnTKem1bPW-GHlDbSWb6L0Dkw9_4GcTu-B3mTaJNo8T83b4NC1icR3Je8MtJsKhec4Qp-3uQD9JPbWkJrPsZAzEJvJcjK
+   Description: 2025推荐书单 - 聊一下更多精彩
+
+
+
+
+
+好书推荐官
+820人聊过
+                
+
+                    这是一个好书推荐专家，能够根据读者的需求和兴趣推荐高质量书籍，并提供个性化的阅读建议。
+                
+
+
+
+
+            
+            嘿，朋友！很高兴为你推荐2025年的书单。这一年有许多值得一读的书籍，涵盖了不同领域和风格。以下是我为你精心挑选的几本好书：
+
+1. 《命运》：这本书以99岁阿太的一生为主线，通过她的讲述，展现了福建闽南沿海小镇几代人的故事。它让我们感受到命运的无常，以及人们在命运面前
+
+Metadata:
+- Total results: 5
+- Language: zh
+- Country: cn
+2025-04-16 21:59:57.438 | INFO     | __main__:cleanup:137 - Cleaning up resources

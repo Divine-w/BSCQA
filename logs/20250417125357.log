@@ -1,0 +1,204 @@
+2025-04-17 12:53:58.659 | INFO     | __main__:register_tool:73 - Registered tool: web_search
+2025-04-17 12:53:58.660 | INFO     | __main__:register_tool:73 - Registered tool: bibSQL
+2025-04-17 12:53:58.660 | INFO     | __main__:run:156 - Starting OpenManus server (stdio mode)
+2025-04-17 12:54:25.712 | INFO     | __main__:tool_method:42 - Executing bibSQL: {'question': '推荐2025年出版的新书，包含书名、作者、简介和ISBN号'}
+2025-04-17 12:54:25.712 | INFO     | __main__:tool_method:45 - Result of bibSQL: 书目数据库中未找到相关内容
+2025-04-17 12:54:32.836 | INFO     | __main__:tool_method:42 - Executing web_search: {'query': '2025年即将出版的新书', 'num_results': 10, 'lang': 'zh', 'country': None, 'fetch_content': None}
+2025-04-17 12:54:32.837 | INFO     | app.tool.web_search:_try_all_engines:333 - 🔎 Attempting search with Bing...
+2025-04-17 12:54:33.219 | INFO     | app.tool.web_search:_try_all_engines:333 - 🔎 Attempting search with Baidu...
+2025-04-17 12:54:34.156 | INFO     | __main__:tool_method:45 - Result of web_search: Search results for '2025年即将出版的新书':
+
+1. 1月价值新书榜|2025年什么书会火?50本新书解码出版新风向!
+   URL: http://www.baidu.com/link?url=derjY-gO2pg0K9NT1DGPKfaK4maocQnDp_5ZGNvWNh46d32VypEyCHgJnlNzTV64PoGsOPdrWcDAAwnBTPNKVK
+   Description: 1月价值新书榜|2025年什么书会火?50本新书解码出版新风向!
+
+
+
+
+
+
+
+
+2025年1月24日  出版社:浙江古籍出版社 出版时间:2025年1月 定价:188.00元 《大唐国库》是我国第一部研究古代国库制度之作,从国家预算、会计审计、收支出纳、钱帛财物、府库调拨等方面,系统...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+2. 2025年,这些新书值得我们期待_腾讯新闻
+   URL: http://www.baidu.com/link?url=4xWoyqaNG4IItWP2WiVO8Ui80UyqUqtDa_gYmGFUPZlZehj-aLRXM3o8Q1QsShdhkrAR0fi1Xd5Ynvhk2ixGAq
+   Description: 2025年,这些新书值得我们期待_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月16日  “我也只是一个人而已。”该系列第二部《庞然大物》也即将出版。 《直人》(暂名) [美]理查德·拉索 著 大方·中信出版集团 本书讲述了美国一所“锈带”地区大学教职工的中年...腾讯网
+
+
+播报
+
+
+
+暂停
+
+3. 2025年开年值得关注的文学新书30种
+   URL: http://www.baidu.com/link?url=MoUIY8iAVHNBY3LaWx7kANciF9JUTEgJgiadb7LLRAsnKqG1P1eR26xukPvY3bL-fc1htbyf6AynCwmPkdVyimdbGTYP_2GBRDFXSIhi6hG
+   Description: 2025年开年值得关注的文学新书30种
+
+
+
+
+
+
+
+
+2025年1月10日  《二月河文存》,二月河著,周百义编,河南文艺出版社2025年2月第一版,352.00元 《二月河文存》是二月河除“落霞三部曲”外作品的一次集大成之作,全四册,共130余万字。本书编目...个人图书馆
+
+
+播报
+
+
+
+暂停
+
+4. 大家还在搜2025年3月新书推荐最近出了什么新书2025年十大畅销书2025年哪些中国作家出新书2020年最近出版新书2024要绝版的实体书即将出版的书2024年各大出版社新书预告
+   URL: /s?wd=2025%E5%B9%B43%E6%9C%88%E6%96%B0%E4%B9%A6%E6%8E%A8%E8%8D%90&usm=1&ie=utf-8&rsv_pq=ac4da3cd00064c09&oq=2025%E5%B9%B4%E5%8D%B3%E5%B0%86%E5%87%BA%E7%89%88%E7%9A%84%E6%96%B0%E4%B9%A6&rsv_t=93d1i5qLxxuNX1qbmH42JTnqhoBgUAFvBmPvL88lB9GdEPxUirC1v5BPJLc&rsf=101631101&rsv_dl=0_prs_28608_1
+   Description: 大家还在搜2025年3月新书推荐最近出了什么新书2025年十大畅销书2025年哪些中国作家出新书2020年最近出版新书2024要绝版的实体书即将出版的书2024年各大出版社新书预告
+
+5. 2025年新书推荐 - 聊一下更多精彩
+   URL: http://www.baidu.com/link?url=ngI-Fv8BID6Hn7wy6btugvWjrrZdeiFIDmLQmDyTtLv4d-A4ywpSDuPAORT3gf3N8cyVtTLMqgaL7DeAXqeVOks810oTG4daE-y7jXWg5xuQx4pPh8boidraTLSZ6lByQELYuovOUWzXwribZ_7bgHvioCML2z4zuZAEoKEWw2bNdTxUPUhqpT2FcBZkWwT6vBQqw0py9mIuJrdL7ciV-FtJXCgWk6GO_SAuT0IREElqAKYonaIg4h-MNThGj7e67NESFU3MS0r4PwAFui61U48EWq1Tp7ytgM6PYRIEv_PeifgHAjo-JAJq0GuUEOQZD4Tm_JmHWsWo8kYg5xdv6hA-2uQ2xW9H9JWRhwcHhquypLPKzWio7EP8yHh37fTj-vkdZ8L78anPz8qN3i51CAHHwvl3T5vOsMlqid9WY_A0Qw67TYZ1JzwmzilVrel34FY-vNKWDB6Ts2Dp3edocRbDlgNUDKqhaxWxeh3mauRlAUYnCjXWKige-daSmh0gkfR0_h0yi6cu6Pn5E-GnFmHDK7rDMXl7Clnf5ds-e7zY6RQZHUVuHI2kp0FO4O8rjRPvGrA2xexmui9LP-7c0YTma780kdJgdhNjCTY3a_cEaX_cl0Q3WsIbxEXzXUlDaRrli7tufXr43QUOhuDgSi7jEDbCTlz3mP_fiB1ymGv6okj2lZW2pSRDUMMwu3KugDWZqil9ncjXQkFUE4p5xuB-3gQmdyzjipNzL_hWjnW
+   Description: 2025年新书推荐 - 聊一下更多精彩
+
+
+
+
+
+书籍大全查询
+100万+人聊过
+                
+
+                    这是一个专业分享图书书籍的AI助手，能够为用户提供图书书籍知识和解答相关问题。
+                
+
+
+
+
+            
+            以下是一些2025年的新书推荐：
+
+文学类
+
+* 《寻金记》：阿来的长篇新作，讲述了一个隐喻颇深的寻金故事。小说聚焦川军、匪帮、堂口等多种力量的抗战过程，描写了地方割据势力的建立、现代国家与古老部落的较量。
+* 《余华文学课：九岁的委屈和九十岁的委屈》：改编自余华在大学
+
+6. 2025年,最值得关注的60本新书_腾讯新闻
+   URL: http://www.baidu.com/link?url=4xWoyqaNG4IItWP2WiVO8Ui80UyqUqtDa_gYmGFUPZlZehj-aLRXM3o8Q1QsShdhZrNbAEYvrn6FmS9YE0LNGq
+   Description: 2025年,最值得关注的60本新书_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月8日  2025重磅新书TOP10 01. 《焦虑的一代》(封面暂定) 作者:乔纳森·海特 预计出版时间:2025年4月 “一个正在进行的全球行动” 如何养育手机里泡大的孩子?如何走出“在现实世界中...腾讯网
+
+7. 上海译文出版社2025年新书揭晓:阅读之旅从这里开始!_读者_...
+   URL: http://www.baidu.com/link?url=cNoSwZACwvdQYQjdsrsg9klCdQosKrxwXEh4Yy5fvKlnaSg7EwMpuGuj4vo0Z3P0MBm1exjge0iqHnAIgfsM8q
+   Description: 上海译文出版社2025年新书揭晓:阅读之旅从这里开始!_读者_...2025年4月7日  2025年,上海译文出版社如同一股清泉,涌现出一系列值得期待的新书。这场阅读的盛宴是由社长韩卫东致辞开场,作为2017年度中国十大出版人物之一,韩卫东不仅拥有丰...搜狐网
+
+
+播报
+
+
+
+暂停
+
+8. 2025年最值得关注的10本新书:从文学到科技的思维盛宴
+   URL: http://www.baidu.com/link?url=FoARoC4j8EgwMp8W6KhYchhLLQPclHB8KCBnKSxdKDf0lnFqQomgqdCpkrxBl_TBjrGC1SN2Q-hp_A4PbLILXueGSvS2HBm9HcBW0U4k3n_
+   Description: 2025年最值得关注的10本新书:从文学到科技的思维盛宴
+
+
+
+
+
+
+
+
+2025年3月19日  2025年的新书市场呈现出多元融合的态势，既有文学巨匠对时代的深度回应，也有科技与人文的跨界探索，更有聚焦社会议题的非虚构力作。以下精选的10本新书，不仅承载了作者对世...
+
+
+
+
+小程故事多多多
+
+
+播报
+
+
+
+暂停
+
+9. 收藏!2025年“中国好书”书单来了
+   URL: http://www.baidu.com/link?url=FoARoC4j8EgwMp8W6KhYchhLLQPclHB8KCBnKSxdKDexLHD9LFJVAJokXW6b6hlrPJ9TgRv0Tn9dNVkjuSUoezWiPZJoQoldE3aMvHLT-LC
+   Description: 收藏!2025年“中国好书”书单来了
+
+
+
+
+
+
+
+
+2025年3月14日  收藏！2025年“中国好书”书单来了 迟子建最新散文集、甜瓜奶奶吴明珠的故事、西安导游芥末解读兵马俑；还有中国民间诸神传说，未来技术意念通信，汉字书法之美，青藏高原生...
+
+
+
+
+人民日报
+
+
+播报
+
+
+
+暂停
+
+10. 上海译文出版社重磅新书将亮相2025北京图书订货会_快讯_中...
+   URL: http://www.baidu.com/link?url=TOzih-n6mqPhJUpy3vImuwSsfLd8DS21KNYuOxy7DE4DD_WnDTDNPmwuoUf4okpxk3p6dFMGiVtYBNkoikyWkq
+   Description: 上海译文出版社重磅新书将亮相2025北京图书订货会_快讯_中...
+
+
+
+
+
+
+
+
+2025年1月6日  《英汉大词典》(第3版)即将在2025年上半年出版。这是该词典继1989年首版和2007年第2版之后的又一次重要更新。作为国家辞书编纂出版规划的重点项目,《英汉大词典》自1975年立项...中国出版传媒商报
+
+
+播报
+
+
+
+暂停
+
+Metadata:
+- Total results: 10
+- Language: zh
+- Country: cn
+2025-04-17 12:54:55.045 | INFO     | __main__:cleanup:137 - Cleaning up resources

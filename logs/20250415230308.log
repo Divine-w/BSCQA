@@ -1,0 +1,303 @@
+2025-04-15 23:03:10.231 | INFO     | __main__:register_tool:71 - Registered tool: web_search
+2025-04-15 23:03:10.232 | INFO     | __main__:register_tool:71 - Registered tool: bibSQL
+2025-04-15 23:03:10.232 | INFO     | __main__:run:154 - Starting OpenManus server (stdio mode)
+2025-04-15 23:03:32.671 | INFO     | __main__:tool_method:40 - Executing web_search: {'query': '2025年出版的文学作品 宣布', 'num_results': 5, 'lang': None, 'country': None, 'fetch_content': None}
+2025-04-15 23:03:32.672 | INFO     | app.tool.web_search:_try_all_engines:333 - 🔎 Attempting search with Baidu...
+2025-04-15 23:03:33.569 | INFO     | __main__:tool_method:43 - Result of web_search: Search results for '2025年出版的文学作品 宣布':
+
+1. 上海译文出版社2025年新书揭晓:阅读之旅从这里开始!_读者_...
+   URL: http://www.baidu.com/link?url=nowwHYyAB9tXVRB1RzwTm16TbgnxWD_KQJHoMe8SHZMa_yGidnDxcgXnbOED4kHjRQBVi2PiDYxtvXLAvHqiTa
+   Description: 上海译文出版社2025年新书揭晓:阅读之旅从这里开始!_读者_...2025年4月7日  作为一家历史悠久的出版社,上海译文出版社始终坚持以文学为核心,以传递优秀文化为使命。2025年初的书单中,既有经典作品的再版,也有新兴作家的作品,他们以独特的...搜狐网
+
+
+播报
+
+
+
+暂停
+
+2. 重磅!2025《人民文学》“人民阅卷·读者活动周”活动入选...
+   URL: http://www.baidu.com/link?url=nowwHYyAB9tXVRB1RzwTm16TbgnxWD_KQJHoMe8SHZLliTfENc3ThhT6HVnbDBTTmUP4Dhp3_Z5bYveq2v_Kza
+   Description: 重磅!2025《人民文学》“人民阅卷·读者活动周”活动入选...2025年4月7日  2025年的《人民文学》“人民阅卷·读者活动周”可谓备受瞩目。这一活动自启动以来,就吸引了全国各地的文学爱好者投入热情报名。正如许多读者所期待的,这不仅是...搜狐网
+
+
+播报
+
+
+
+暂停
+
+3. 2025年,这些新书值得我们期待_腾讯新闻
+   URL: http://www.baidu.com/link?url=-aBZ9R9KRF8LtyzPSVxrPBfGQyUaDGFWbdG-s6X3wiFofTQINgcFPQurbEFLWINhYKf3cqwv8ILdMX8-hklsva
+   Description: 2025年,这些新书值得我们期待_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月9日  本书是“日本战争研究第一人”、东京大学历史学教授、日本近代军事史专家加藤阳子在《日本人为何选择了战争》《病入股肱: 日本近代史上的天皇与军队》之后第三本译为中文的“...腾讯新闻
+
+
+播报
+
+
+
+暂停
+
+4. 2025年开年值得关注的文学新书30种
+   URL: http://www.baidu.com/link?url=oupYjkwPdlJB6iX-owHzVKvebSoRg30ELKCCcFfE3P4O5-Hp6h3gcxjnQvFycPlqImB8TX8no1k9ecCwiNnGEjSzm52VQshpRYpWk3tP2sS
+   Description: 2025年开年值得关注的文学新书30种
+
+
+
+
+
+
+
+
+2025年1月10日  “光的赞歌”丛书(7册),《人民文学》杂志社编,辽宁人民出版社2025年1月第一版,分册定价58.00元,总定价406.00元 本书精选《人民文学》杂志“光的赞歌”栏目刊发的优秀作品,分...个人图书馆
+
+
+播报
+
+
+
+暂停
+
+5. 新的一年,开启阅读之旅|读者|图书|新书|作家|文学|订货会_...
+   URL: http://www.baidu.com/link?url=xkP-oj6jN60dbV_nyNfNpUZdx90nN1Fv7GUToEDeuPREmSNxEXTexEgEw3t4arr2EXzubmDOskpGAY6jo9Xfma
+   Description: 新的一年,开启阅读之旅|读者|图书|新书|作家|文学|订货会_...
+
+
+
+
+
+
+
+
+2025年1月16日  作家王树增深耕纪实文学创作数十年,其书写现代革命战争的《长征》《抗日战争》《解放战争》《朝鲜战争》等作品脍炙人口。不久前,王树增新作《天著春秋》由人民文学出版社出版...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+Metadata:
+- Total results: 5
+- Language: zh
+- Country: cn
+2025-04-15 23:04:10.237 | INFO     | __main__:tool_method:40 - Executing bibSQL: {'question': '2025年出版的文学作品有哪些？请列出书名、作者、出版社和简介。'}
+2025-04-15 23:04:40.383 | INFO     | __main__:tool_method:40 - Executing web_search: {'query': '2025年文学新书完整列表', 'num_results': 10, 'lang': None, 'country': None, 'fetch_content': None}
+2025-04-15 23:04:40.383 | INFO     | app.tool.web_search:_try_all_engines:333 - 🔎 Attempting search with Baidu...
+2025-04-15 23:04:41.230 | INFO     | __main__:tool_method:43 - Result of web_search: Search results for '2025年文学新书完整列表':
+
+1. 2025年开年值得关注的文学新书30种
+   URL: http://www.baidu.com/link?url=AdzDJgcM7TezYik9Np0M-2F7qk3KfqwJxWn1yDh3aHC7EHa-WQ_EPnamWow7j_5SP5qhWlaZnkCOkvprPDQA9A4SH8Q0QZX4gj0fiCp5iRq
+   Description: 2025年开年值得关注的文学新书30种
+
+
+
+
+
+
+
+
+2025年1月10日  《精魂从脚底升起:洛尔迦演讲录》[西]费德里科·加西亚·洛尔迦著,周骏伟译,中信出版·大方2025年1月第一版,59.00元 《精魂从脚底升起:洛尔迦演讲录》是西班牙著名诗人、剧作...个人图书馆
+
+
+播报
+
+
+
+暂停
+
+2. 2025年,这些新书值得我们期待_腾讯新闻
+   URL: http://www.baidu.com/link?url=UxZOwqF8XbFF7xxBZMohCyrRknW7B3lb1jtNcRMHJw0-NgKLZGTxlVNG3GK0-rC1wGfshNtQnNpcNkTvnTYbaa
+   Description: 2025年,这些新书值得我们期待_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月16日  磨铁大鱼读品的韩国文学系列曾出版赵南柱的《82年的金智英》、韩江布克国际奖作品《白》,以及入围23年布克奖短名单的千明官的《鲸》。韩国作家韩江获奖后,《素食者》销量已接...腾讯网
+
+
+播报
+
+
+
+暂停
+
+3. 2025 年 15 本令人翘首以盼的新书出炉|亨利|泰勒|奥运会|...
+   URL: http://www.baidu.com/link?url=FX8MGmWn76wKEO6Vek5lfmdRkX0CIib5nhW4i30Ea7y13K3RQrHk3LqcoMqcGZZgJ5rNXC03SUh1JMvY2_ejXa
+   Description: 2025 年 15 本令人翘首以盼的新书出炉|亨利|泰勒|奥运会|...
+
+
+
+
+
+
+
+
+2025年3月28日  “快乐之皇” 作者:海洋·武(5 月 13 日) 今年,武凭借《时间是位母亲》回归诗歌领域,2025 年他将重返小说创作。《快乐之皇》是对选定的家庭和意外的友谊的致敬,开篇是一位 19...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+4. 1月价值新书榜|2025年什么书会火?50本新书解码出版新风向!...
+   URL: http://www.baidu.com/link?url=FX8MGmWn76wKEO6Vek5lfmdRkX0CIib5nhW4i30Ea7z1GTf9aArOa8_TcTc3L_LQ2BeyocVOxhYXcXgY9HLVyq
+   Description: 1月价值新书榜|2025年什么书会火?50本新书解码出版新风向!...
+
+
+
+
+
+
+
+
+2025年1月24日  本类别中值得一提的是广西师范大学出版社的《春风最随美人意》,该书是知名收藏家王帅的美学随笔,汇集了作者10年收藏心得,目前位居当当文学新书热卖榜月榜第3。 《诗词中国》 ...
+
+
+
+
+网易
+
+
+播报
+
+
+
+暂停
+
+5. 2025年,这些新书值得我们期待_腾讯新闻
+   URL: http://www.baidu.com/link?url=hqufY6r8UWKDiOBMFRK8GuU3pmmadN8J5XvAh3std8QsSxExn8GpBwvZbN7HyeDZ3Kp-OHCqUi-e2Ik2UF67Y_
+   Description: 2025年,这些新书值得我们期待_腾讯新闻
+
+
+
+
+
+
+
+
+2025年1月9日  [法] 迪迪埃·埃里蓬 著 陆一琛 译 明室 2025-9 法国思想家、《回归故里》作者迪迪埃·埃里蓬延续前作,从自身经历出发,回溯平民阶层成长路径,探索社会暴力机制,与无法逃脱的社...腾讯新闻
+
+
+播报
+
+
+
+暂停
+
+6. 大家还在搜2024年现书2021年最火的新书2021年出版的文学作品2024年度书单2025年新书销量揭晓新畅销书排行榜前十名2023最新2021年小说新书2023年经济学新书
+   URL: /s?wd=2024%E5%B9%B4%E7%8E%B0%E4%B9%A6&ie=utf-8&rsv_pq=9768be920000f5fc&oq=2025%E5%B9%B4%E6%96%87%E5%AD%A6%E6%96%B0%E4%B9%A6%E5%AE%8C%E6%95%B4%E5%88%97%E8%A1%A8&rsv_t=3171JBtsm00%2BePIMMpgViIdqHLStb3uGnOvEx4yLTkaxyJOU3AGEM2vGuXk&rsf=101636803&rsv_dl=0_prs_28608_1
+   Description: 大家还在搜2024年现书2021年最火的新书2021年出版的文学作品2024年度书单2025年新书销量揭晓新畅销书排行榜前十名2023最新2021年小说新书2023年经济学新书
+
+7. 2025年最值得关注的10本新书:从文学到科技的思维盛宴
+   URL: http://www.baidu.com/link?url=C4-qTvkSVdYjPgB4p6EinxM_6cMVLJCeEXJptdwORS5RqemnrVM-FtpYR2klGloi_akGTTlA-4pNQ1Y-_oz6aYIcX6xydhrQ9EJiEQv38be
+   Description: 2025年最值得关注的10本新书:从文学到科技的思维盛宴
+
+
+
+
+
+
+
+
+2025年3月19日  2025年的新书市场呈现出多元融合的态势，既有文学巨匠对时代的深度回应，也有科技与人文的跨界探索，更有聚焦社会议题的非虚构力作。以下精选的10本新书，不仅承载了作者对世...
+
+
+
+
+小程故事多多多
+
+
+播报
+
+
+
+暂停
+
+8. 2025文学新书推荐:不可错过的30本书单_价格_刘庆邦_王树增
+   URL: http://www.baidu.com/link?url=Y8xWitWQk8i_wFDd1wJFqYKD4wy2b5oVi-rZCjbzT8RiuuzBGYoubdoYijQwZpkwfycwDHA3qOrcP7z9PpEXQK
+   Description: 2025文学新书推荐:不可错过的30本书单_价格_刘庆邦_王树增2025年1月10日  随着2025年的到来,新一年的文学之旅在无形中已经开启。《中华读书报》特意为书迷们准备了一份2025年值得关注的文学新书推荐,涵盖了多种类型与主题,接下来就让...搜狐网
+
+
+播报
+
+
+
+暂停
+
+9. KEY-可以文化2025新书预告·原创文学&人文学术
+   URL: http://www.baidu.com/link?url=hqufY6r8UWKDiOBMFRK8Gv9C9ZRzGAbBQ67BzRpz1yEmlS0Yq3zRDfQGJFfKmGE09Is-xfJ5BweLpSlnHbVKzB8wmp2s3lIe9pdELfniG9y
+   Description: KEY-可以文化2025新书预告·原创文学&人文学术
+
+
+
+
+
+
+
+
+2025年1月9日  获茅盾文学奖25周年纪念版 阿来 著 预计2025年4月出版 阿来荣获第五届茅盾文学奖的作品《尘埃落定》,也是中国当代文学的经典之作,自出版以来畅销数百万册,深受读者喜爱。2025...微博
+
+
+播报
+
+
+
+暂停
+
+10. 2025年,这40本新书值得期待
+   URL: http://www.baidu.com/link?url=C4-qTvkSVdYjPgB4p6EinxM_6cMVLJCeEXJptdwORSyoP5HIpR4sq2vZ8Zyas6FdA_WH8IXiwk5_ne429GzRdc_OmU42q0a0hwp-2fiEw3W
+   Description: 2025年,这40本新书值得期待
+
+
+
+
+
+
+
+
+2025年1月22日  《地狱考》（暂定名）作者：[美]匡灵秀  出品方：中信·无界出版社：中信出版集团译者：姜昊骞译校：陈阳预计出版时间：2025年6月（书封待定，图为外版封面） 匡灵秀2025年最...
+
+
+
+
+城市金融报融媒体中心
+
+
+播报
+
+
+
+暂停
+
+Metadata:
+- Total results: 10
+- Language: zh
+- Country: cn
+2025-04-15 23:07:08.500 | INFO     | __main__:cleanup:135 - Cleaning up resources

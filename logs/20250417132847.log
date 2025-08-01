@@ -1,0 +1,25 @@
+2025-04-17 13:28:48.732 | INFO     | __main__:register_tool:73 - Registered tool: web_search
+2025-04-17 13:28:48.733 | INFO     | __main__:register_tool:73 - Registered tool: bibSQL
+2025-04-17 13:28:48.734 | INFO     | __main__:run:156 - Starting OpenManus server (stdio mode)
+2025-04-17 13:29:02.271 | INFO     | __main__:tool_method:42 - Executing bibSQL: {'question': '有本书的主角叫高觉新，这本书叫什么？'}
+2025-04-17 13:29:02.272 | INFO     | __main__:tool_method:45 - Result of bibSQL: 书目数据库中未找到相关内容
+2025-04-17 13:29:13.607 | INFO     | __main__:tool_method:42 - Executing web_search: {'query': '高觉新 主角的小说', 'num_results': 3, 'lang': None, 'country': None, 'fetch_content': None}
+2025-04-17 13:29:13.608 | INFO     | app.tool.web_search:_try_all_engines:333 - 🔎 Attempting search with Bing...
+2025-04-17 13:29:16.170 | INFO     | __main__:tool_method:45 - Result of web_search: Search results for '高觉新 主角的小说':
+
+1. 觉新 - 百度百科
+   URL: https://baike.baidu.com/item/%E8%A7%89%E6%96%B0/6302618
+
+2. 《高觉新》文学人物形象鉴赏|分析|特点 - 品诗文网
+   URL: https://www.pinshiwen.com/yuexie/rwsc/2019050519660.html
+   Description: 2019年5月5日 · 这部杰作由三个人物、情节相关联的长篇小说《家》、《春》、《秋》所组成，其中以《家》的成就为最高。 高觉新是《家》中的重要人物之一。 在封建社会，家长制是整个 …
+
+3. 家 (小说) - 维基百科，自由的百科全书
+   URL: https://zh.wikipedia.org/zh-hans/%E5%AE%B6_(%E5%B0%8F%E8%AF%B4)
+   Description: 《家》是由 中国 作家 巴金 创作的 长篇小说， 激流三部曲 （《家》、《春》、《秋》）中的第一部。 《家》被认为是巴金的代表作之一。 最早于1931年在《时报》开始连载，原篇名为《激 …
+
+Metadata:
+- Total results: 3
+- Language: zh
+- Country: cn
+2025-04-17 13:29:26.777 | INFO     | __main__:cleanup:137 - Cleaning up resources
